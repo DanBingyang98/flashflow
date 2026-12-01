@@ -44,6 +44,17 @@
 
 金额必须带单位与精度。政策是**乘数**（如 1.298701），不是百分比（129.87%），两者不能混写。
 
+## 1.5 文件名使用英文
+
+- 文件名、目录名一律使用英文，禁止中文、拼音和空格。
+- 命名风格跟随技术栈约定，不另造规则：
+  - Markdown 与配置：kebab-case，如 `product-overview.md`、`approval-actions.md`。
+  - Java 类：PascalCase，如 `RechargeRequest.java`；包名全小写点分。
+  - Vue 组件：PascalCase，如 `RechargeDetail.vue`。
+  - 脚本与部署文件：kebab-case，如 `docker-compose.yml`。
+- 文档标题可以是中文（写在文档头的"文档："字段里），文件名不受标题影响。
+- 新增文件前先看同类文件的命名风格，保持一致；不确定时选 kebab-case。
+
 # 2. 标题与编号
 
 ## 2.1 层级映射
@@ -106,8 +117,9 @@
 2. "我们""大家""咱们"等口语主语。
 3. 未定义的缩写。
 4. 同一概念多种叫法。
-5. 金额不带口径、不带单位。
-6. 用百分比描述政策乘数。
+5. 中文、拼音或带空格的文件名、目录名。
+6. 金额不带口径、不带单位。
+7. 用百分比描述政策乘数。
 
 # 6. 权威文档索引
 
@@ -118,3 +130,10 @@
 | 领域模型 | [domain-model.md](docs/domain/domain-model.md) | 待产出（#3） |
 | 数据模型 | [data-model.md](docs/domain/data-model.md) | 待产出（#7） |
 | 架构与模块边界 | [architecture.md](docs/architecture/architecture.md) | 待产出（#5） |
+
+# 7. 变更记录
+
+| 日期 | 变更 |
+|---|---|
+| 2026-12-01 | v1：语言、标题编号、文档结构、引用、禁止事项、权威文档索引 |
+| 2026-12-01 | 新增 1.5 文件名使用英文，并将本文件更名为 `document-conventions.md` |
