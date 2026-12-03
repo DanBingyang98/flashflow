@@ -1,2 +1,5 @@
 # 本地 DSH 运行产物
 .dsh-bundles/
+
+# 本地编辑器配置（Obsidian）
+.obsidian/
